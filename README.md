@@ -17,23 +17,24 @@ A beginner-friendly Python project that analyzes student marks and generates aca
 - Exception handling
 
 ## How to Run
+
 1. Install Python.
 2. Download `marks_analyzer.py`.
 3. Run the following command:
 
-​```bash
+```bash
 python marks_analyzer.py
-​```
+```
 
 ## Sample Output
 
-​```text
+```text
 Total Marks: 400.0/500
 Percentage: 80.00%
 Highest Marks: 90.0
 Lowest Marks: 70.0
 Result: PASS
-​```
+```
 
 ## Future Improvements
 - Graphical visualization of marks
